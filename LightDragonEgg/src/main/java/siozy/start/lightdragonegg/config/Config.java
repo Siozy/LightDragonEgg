@@ -1,0 +1,36 @@
+package siozy.start.lightdragonegg.config;
+
+import org.bukkit.command.CommandSender;
+import org.bukkit.configuration.ConfigurationSection;
+import org.bukkit.configuration.file.FileConfiguration;
+import org.novasparkle.lunaspring.API.configuration.IConfig;
+import siozy.start.lightdragonegg.LightDragonEgg;
+
+public class Config {
+    private static IConfig config;
+
+    public static FileConfiguration self() {
+        return config.self();
+    }
+
+    public static void init() {
+        LightDragonEgg.getInstance().saveDefaultConfig();
+        config = new IConfig(LightDragonEgg.getInstance());
+    }
+
+    public static void reload() {
+        config.reload(LightDragonEgg.getInstance());
+    }
+
+    public static void sendMessage(CommandSender sender, String id, String...rpl) {
+        config.sendMessage(sender, id, rpl);
+    }
+
+    public static int getInt(String path) {
+        return config.getInt(path);
+    }
+
+    public static ConfigurationSection getSection(String path) {
+        return config.getSection(path);
+    }
+}

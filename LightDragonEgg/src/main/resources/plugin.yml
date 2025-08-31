@@ -1,0 +1,12 @@
+name: LightDragonEgg
+version: '${project.version}'
+main: siozy.start.lightdragonegg.LightDragonEgg
+api-version: '1.16'
+commands:
+  lightdragonegg:
+    aliases:
+      - ldg
+      - lightdg
+depend:
+  - LunaSpring
+  - SateJewels

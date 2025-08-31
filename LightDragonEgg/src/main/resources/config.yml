@@ -1,0 +1,24 @@
+decorations: []
+confirmButton:
+  material: DIAMOND
+  displayName: ""
+  lore:
+    - "[giveAmount]"
+  enchanted: true
+  slots:
+    - "0-10"
+cancelButton:
+  material: DIAMOND
+  displayName: ""
+  lore: []
+  enchanted: true
+  slots:
+    - "11-20"
+settings:
+  giveAmount: 10
+messages:
+  onOpenMenu: ""
+  canceled: ""
+  reloaded: ""
+  onGetJewels: "[amount]"
+  onPlayerGetJewels: "[player], [amount]"
